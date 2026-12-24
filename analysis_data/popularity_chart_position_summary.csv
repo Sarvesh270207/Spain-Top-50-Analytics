@@ -1,0 +1,5 @@
+popularity_category,unique_tracks,average_chart_position,average_peak_position,average_chart_days
+Low (0-40),38,38.54,36.05,1.53
+Moderate (41-60),58,38.21,32.66,4.22
+High (61-80),305,31.78,21.06,40.3
+Very High (81-100),174,29.29,16.34,86.82

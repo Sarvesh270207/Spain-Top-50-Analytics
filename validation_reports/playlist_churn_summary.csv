@@ -1,0 +1,11 @@
+metric,value
+Total Snapshot Comparisons,553.0
+Total Entries,953.0
+Total Exits,953.0
+Average Entries Per Comparison,1.7233273056057865
+Average Retained Tracks,48.276672694394215
+Average Retention Rate,96.55334538878843
+Average Turnover Rate,3.446654611211573
+Average Churn Intensity,3.446654611211573
+Maximum Turnover Rate,46.0
+Minimum Turnover Rate,0.0

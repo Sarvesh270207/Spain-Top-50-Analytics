@@ -1,0 +1,11 @@
+release_category,lifecycle_stage,observations,unique_tracks,percentage
+album,Decline,3999,130,35.95
+album,Growth,2469,122,22.2
+album,Mature,1501,75,13.49
+album,New Entry,1498,292,13.47
+album,Peak,1657,37,14.9
+single,Decline,5077,174,33.7
+single,Growth,3147,168,20.89
+single,Mature,2186,128,14.51
+single,New Entry,1625,267,10.79
+single,Peak,3031,70,20.12

@@ -1,0 +1,6 @@
+album_size_category,unique_tracks,average_chart_days,median_chart_days,average_peak_position,average_popularity
+1-5 tracks,256,57.64,24.0,21.01,75.45
+6-10 tracks,54,32.83,12.0,26.48,60.4
+11-15 tracks,82,42.95,6.0,23.8,67.77
+16-20 tracks,119,30.12,5.0,22.24,66.66
+Over 20 tracks,39,43.0,8.0,20.92,63.52

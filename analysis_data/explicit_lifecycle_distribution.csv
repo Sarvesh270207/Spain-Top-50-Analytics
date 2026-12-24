@@ -1,0 +1,11 @@
+content_category,lifecycle_stage,observations,unique_tracks,percentage
+Explicit,Decline,3823,139,33.55
+Explicit,Growth,2368,130,20.78
+Explicit,Mature,1762,94,15.46
+Explicit,New Entry,1390,250,12.2
+Explicit,Peak,2052,48,18.01
+Non-Explicit,Decline,5682,176,35.51
+Non-Explicit,Growth,3557,171,22.23
+Non-Explicit,Mature,2139,121,13.37
+Non-Explicit,New Entry,1818,320,11.36
+Non-Explicit,Peak,2806,65,17.54

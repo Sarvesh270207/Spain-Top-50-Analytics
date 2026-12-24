@@ -1,0 +1,6 @@
+duration_category,unique_tracks,average_chart_days,median_chart_days,average_peak_position,average_popularity
+Under 2 min,11,12.64,3.0,29.27,62.05
+2-3 min,210,44.81,9.0,23.69,68.14
+3-4 min,252,49.42,12.5,21.04,71.3
+4-5 min,57,43.12,11.0,21.16,72.66
+Over 5 min,20,42.55,15.0,20.95,72.09

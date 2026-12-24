@@ -1,0 +1,9 @@
+metric,value
+Total Observations,27700
+Unique Tracks,575
+Missing Lifecycle Stages,0
+Missing Track Age,0
+Invalid Negative Track Age,0
+Invalid Chart Positions,0
+Stage Counts Equal Total Observations,True
+All Five Stages Present,True

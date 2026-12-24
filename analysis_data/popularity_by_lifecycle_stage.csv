@@ -1,0 +1,6 @@
+lifecycle_stage,observations,unique_tracks,average_popularity,median_popularity,minimum_popularity,maximum_popularity
+Decline,9618,320,81.26,81.0,0,100
+Growth,5983,306,81.13,81.0,0,100
+Mature,3938,218,82.59,83.0,19,100
+New Entry,3244,575,71.32,73.0,0,100
+Peak,4917,116,86.1,86.0,0,100

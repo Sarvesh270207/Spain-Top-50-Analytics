@@ -1,0 +1,59 @@
+song_key,artist_key,duration_ms,album_type,total_tracks,is_explicit,observations,first_seen,last_seen,best_position,worst_position
+beautiful things,benson boone,180304,single,1,False,23,2025-03-13,2025-04-06,17,50
+beautiful things,benson boone,180304,album,15,False,68,2025-04-07,2025-06-23,22,49
+coco loco,maluma,166734,single,1,False,56,2024-07-01,2024-08-25,9,50
+coco loco,maluma,166734,album,25,False,57,2024-08-26,2024-11-26,13,50
+cuando te vi | crossover #5,big one & maria becerra & trueno,218400,single,5,True,14,2025-07-05,2025-07-19,20,44
+cuando te vi | crossover #5,big one & maria becerra & trueno,218400,single,1,True,100,2025-07-20,2025-10-28,11,49
+despechá,rosalía,156787,album,24,False,33,2024-05-22,2024-07-11,39,50
+despechá,rosalía,156787,album,24,True,18,2024-07-12,2025-01-02,47,50
+duro,quevedo,162204,single,1,False,22,2025-11-02,2025-11-23,1,26
+duro,quevedo,162204,album,18,False,4,2025-11-24,2025-11-27,11,13
+déjame entrar,rauw alejandro,254705,single,1,True,2,2025-07-25,2025-07-27,47,50
+déjame entrar,rauw alejandro,254705,album,18,True,7,2025-11-17,2025-11-23,17,47
+el merengue,marshmello,189668,album,8,False,5,2024-11-04,2024-11-08,19,35
+el merengue,marshmello,189668,album,11,False,312,2024-11-09,2025-11-18,21,50
+extasisssssss,saiko,116666,single,2,False,4,2024-12-20,2024-12-23,18,37
+extasisssssss,saiko,116666,album,7,False,39,2024-12-24,2025-01-31,25,49
+ferxxo 151,feid,195320,album,15,False,12,2024-09-30,2024-10-11,17,46
+ferxxo 151,feid,195386,album,16,False,8,2024-10-12,2024-11-06,41,50
+friki,gonzy,189066,single,1,True,154,2025-05-10,2025-10-12,8,49
+friki,gonzy,189066,album,18,True,44,2025-10-13,2025-11-26,10,49
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)",oscar el ruso & samuel g & omar montes,248004,single,1,False,60,2025-01-18,2025-04-01,26,50
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)",oscar el ruso & samuel g & omar montes,248010,single,1,False,11,2025-05-05,2025-06-17,45,50
+k-pop,travis scott & bad bunny & the weeknd,185220,single,1,True,11,2024-07-23,2024-08-05,21,50
+k-pop,travis scott & bad bunny & the weeknd,185220,single,4,True,3,2024-07-26,2024-07-28,31,35
+la sevillana - sevillanas,omar montes,220346,single,1,False,28,2025-05-05,2025-06-01,8,22
+la sevillana - sevillanas,omar montes,220360,album,11,False,32,2025-06-02,2025-07-03,18,49
+las babys,aitana,153827,single,1,False,4,2024-06-09,2024-06-12,4,8
+las babys,aitana,153827,single,1,True,78,2024-06-13,2024-08-29,9,40
+luces de tecno,feid,163786,album,15,False,12,2024-09-30,2024-10-11,7,23
+luces de tecno,feid,164293,album,16,False,112,2024-10-12,2025-02-03,16,50
+m.a.i,milo j,184027,album,9,False,2,2025-01-17,2025-01-18,27,40
+m.a.i,milo j,184027,album,10,False,97,2025-01-19,2025-04-30,4,50
+martini,dei v,164365,single,1,True,45,2025-05-02,2025-06-15,13,47
+martini,dei v,164365,album,16,True,105,2025-06-16,2025-11-23,7,50
+me has invitado a bailar,dani fernández,192906,single,1,False,53,2025-09-04,2025-10-26,18,47
+me has invitado a bailar,dani fernández,192906,album,12,False,32,2025-10-27,2025-11-27,15,40
+offline,young miko,201935,album,16,False,6,2025-04-07,2025-04-12,16,26
+offline,young miko,201935,album,16,True,63,2025-04-13,2025-06-15,16,49
+peligrosa,floyymenor,134930,single,1,True,10,2025-07-31,2025-08-09,26,49
+peligrosa,floyymenor,134930,album,7,True,109,2025-08-10,2025-11-27,3,49
+q u e v a s h a c e r h o y ?,omar courtz,224022,album,17,False,24,2025-09-25,2025-10-18,1,39
+q u e v a s h a c e r h o y ?,omar courtz,224022,album,17,True,40,2025-10-19,2025-11-27,1,24
+rosas,la oreja de van gogh,237026,album,12,False,9,2025-10-17,2025-10-26,30,50
+rosas,la oreja de van gogh,236506,album,15,False,1,2025-10-20,2025-10-20,43,43
+s91,karol g,173005,single,1,False,28,2024-07-16,2024-08-12,29,49
+s91,karol g,173005,album,9,False,21,2024-08-13,2024-09-04,21,49
+seya,gims,188484,album,21,False,99,2024-10-21,2025-01-27,21,50
+seya,gims,188484,album,22,False,10,2025-01-28,2025-02-27,36,50
+supernova,saiko,190909,single,1,False,201,2024-05-18,2024-12-16,1,50
+supernova,saiko,190909,album,16,False,6,2025-04-28,2025-05-03,33,45
+tqmqa,eladio carrion,169911,single,1,False,26,2024-12-17,2025-01-12,26,50
+tqmqa,eladio carrion,169911,album,17,False,6,2025-01-21,2025-01-26,15,48
+trending remix (with myke towers),dei v,225154,single,1,True,103,2025-03-03,2025-06-15,10,45
+trending remix (with myke towers),dei v,225154,album,16,True,34,2025-06-16,2025-07-20,24,49
+un preview,bad bunny,165582,single,1,False,17,2024-09-27,2024-10-13,1,12
+un preview,bad bunny,165582,album,22,True,20,2024-10-14,2024-11-02,18,49
+where she goes,bad bunny,231704,single,1,True,139,2024-05-21,2024-10-06,1,50
+where she goes,bad bunny,231704,album,22,True,15,2024-10-14,2024-10-28,25,49

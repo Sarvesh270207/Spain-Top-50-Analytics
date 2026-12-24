@@ -1,0 +1,61 @@
+TeacherID,TeacherName,TeacherRating,YearsOfExperience,Expertise,Gender,AverageCourseRating,CoursesAssigned,TransactionCount
+TC00001,Leonard Montgomery,3.24,6,Cybersecurity,Female,3.3406666666666665,15,36
+TC00002,Jill Day,4.14,9,Digital Marketing,Female,3.12,9,68
+TC00003,Amber Torres,1.56,4,Design,Male,3.2,15,59
+TC00004,Kristi Scott,4.39,9,Machine Learning,Female,2.4925,8,47
+TC00005,David Williams,3.11,2,Finance,Male,3.292222222222222,18,47
+TC00006,Rebecca Webb,3.36,14,Cybersecurity,Male,3.0626666666666664,15,48
+TC00007,Angela Beard,4.36,6,Machine Learning,Female,2.752222222222222,9,49
+TC00008,Steven Walker,3.54,15,Data Science,Male,3.0366666666666666,9,133
+TC00009,Alexander Tucker,2.22,2,Project Management,Female,2.9993333333333334,15,58
+TC00010,Frances Sanchez,2.18,1,Data Science,Male,3.393529411764706,17,81
+TC00011,Carol Edwards,3.55,8,Artificial Intelligence,Female,2.7755555555555556,9,46
+TC00012,Christopher Nelson,3.85,2,Cybersecurity,Female,2.8066666666666666,9,26
+TC00013,Brian Carrillo,3.42,6,Digital Marketing,Female,3.3264285714285715,14,23
+TC00014,Susan Randolph,2.45,3,Project Management,Male,3.2346153846153842,13,57
+TC00015,John Armstrong,3.07,7,Data Science,Male,3.1710000000000003,20,61
+TC00016,David Carlson,2.92,1,Data Science,Male,3.118823529411765,17,108
+TC00017,Brian Perez,2.33,4,Digital Marketing,Male,3.3729411764705883,17,51
+TC00018,Kari Pierce,4.28,11,Project Management,Female,2.91375,8,93
+TC00019,Tommy Haynes,3.4,8,Digital Marketing,Male,3.4770588235294118,17,35
+TC00020,Tara Reynolds,3.23,10,Digital Marketing,Female,3.619285714285714,14,25
+TC00021,Adam Holmes,3.99,2,Machine Learning,Female,2.752222222222222,9,51
+TC00022,John Holmes,2.5,3,Digital Marketing,Male,3.0475000000000003,16,42
+TC00023,Robert Mack,2.99,4,Finance,Male,3.0072222222222225,18,95
+TC00024,Michael Kim,4.22,6,Digital Marketing,Male,3.265,8,57
+TC00025,Justin Pham,2.17,4,Web Development,Male,2.9106666666666663,15,48
+TC00026,Patrick Wilson,2.83,1,Web Development,Male,3.1713333333333336,15,51
+TC00027,Laurie Michael,1.55,3,Artificial Intelligence,Female,3.2600000000000002,13,133
+TC00028,Timothy Bailey,1.06,3,Business,Female,3.01,16,161
+TC00029,David Webb,3.1,2,Artificial Intelligence,Male,3.1766666666666667,18,66
+TC00030,David Aguirre,3.01,6,Artificial Intelligence,Male,3.307058823529412,17,54
+TC00031,Brenda Mercer,1.86,1,Cybersecurity,Female,3.236666666666667,15,164
+TC00032,James Holder,3.11,1,Cybersecurity,Male,3.1086666666666667,15,36
+TC00033,Wesley Garcia,4.04,12,Design,Female,3.0125,8,137
+TC00034,Brandon Dawson,2.79,3,Web Development,Male,3.1333333333333333,15,51
+TC00035,Sharon Jackson,3.13,5,Digital Marketing,Male,3.480714285714286,14,38
+TC00036,Brenda Mclean,1.39,4,Digital Marketing,Male,3.2126666666666663,15,46
+TC00037,Debra Escobar,4.39,8,Finance,Male,2.8489999999999998,10,117
+TC00038,Jeffrey Clark,2.38,1,Digital Marketing,Male,3.3305555555555557,18,70
+TC00039,Elizabeth Bishop,3.31,7,Finance,Male,3.159375,16,41
+TC00040,Kimberly Miller,4.58,24,Cybersecurity,Male,3.137818181818182,55,3025
+TC00041,Kevin Simpson,3.55,7,Artificial Intelligence,Male,3.0028571428571427,7,44
+TC00042,Yolanda Levine,4.97,21,Machine Learning,Female,3.115636363636364,55,3061
+TC00043,John Williams,1.05,1,Project Management,Female,2.874285714285714,14,68
+TC00044,Barbara Maynard,2.61,4,Finance,Male,3.266428571428572,14,77
+TC00045,Emily Gutierrez,1.07,5,Web Development,Female,3.044705882352941,17,56
+TC00046,Brent Walters,3.87,6,Cybersecurity,Male,2.8066666666666666,9,31
+TC00047,Brad Griffin,1.79,4,Design,Male,3.435714285714286,14,65
+TC00048,Theresa Gonzalez,3.18,7,Finance,Male,3.088,15,33
+TC00049,Valerie Wiley,3.46,6,Machine Learning,Female,2.805625,16,95
+TC00050,Alexander Williams,3.41,3,Digital Marketing,Female,3.3160000000000003,15,24
+TC00051,John Obrien,1.77,2,Design,Female,2.9307142857142856,14,63
+TC00052,Susan Johnson,3.43,12,Business,Female,3.0842105263157897,19,97
+TC00053,Aaron Kirby,4.29,9,Marketing,Male,3.338888888888889,9,120
+TC00054,Shelby Patrick,4.28,7,Artificial Intelligence,Female,2.881111111111111,9,46
+TC00055,Alison Wilson,3.53,12,Cybersecurity,Female,2.76375,8,37
+TC00056,Alexis Everett,3.95,9,Programming,Female,2.8475,8,123
+TC00057,Brittany Scott,3.44,7,Data Science,Male,2.8526666666666665,15,49
+TC00058,Andrew Anderson,3.71,7,Web Development,Male,2.7670000000000003,10,138
+TC00059,Noah Stewart,3.82,6,Cybersecurity,Female,2.795,10,47
+TC00060,Benjamin Gray,3.32,14,Project Management,Female,2.902,15,92

@@ -1,0 +1,10 @@
+metric,value
+Total Tracks in Analysis,550
+Missing Duration Values,0
+Missing Album Size Values,0
+Non-Positive Duration Values,0
+Non-Positive Album Size Values,0
+Missing Duration Categories,0
+Missing Album Size Categories,0
+Duration Category Counts Match,True
+Album Size Category Counts Match,True

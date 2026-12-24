@@ -1,0 +1,7 @@
+,average_popularity,observed_chart_days,calendar_span_days,peak_position,average_position,days_to_peak
+average_popularity,1.0,0.371,0.367,-0.404,-0.254,0.156
+observed_chart_days,0.371,1.0,0.922,-0.509,-0.381,0.381
+calendar_span_days,0.367,0.922,1.0,-0.438,-0.295,0.488
+peak_position,-0.404,-0.509,-0.438,1.0,0.864,-0.111
+average_position,-0.254,-0.381,-0.295,0.864,1.0,-0.062
+days_to_peak,0.156,0.381,0.488,-0.111,-0.062,1.0

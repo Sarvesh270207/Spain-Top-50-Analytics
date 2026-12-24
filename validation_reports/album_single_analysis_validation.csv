@@ -1,0 +1,9 @@
+metric,value
+Total Tracks in Lifecycle Dataset,575
+Tracks with Consistent Release Type,559
+Tracks with Conflicting Release Type,16
+Tracks in Final Analysis,559
+Missing Release Categories,0
+Release Categories in Analysis,2
+Performance Track Counts Match,True
+Stage Distribution Counts Match,True

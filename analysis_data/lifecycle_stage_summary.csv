@@ -1,0 +1,6 @@
+lifecycle_stage,total_observations,unique_tracks,average_position,average_popularity,average_track_age,percentage
+New Entry,3244,575,27.04,71.32,3.12,11.71
+Growth,5983,306,29.72,81.13,113.03,21.6
+Peak,4917,116,5.58,86.1,55.11,17.75
+Mature,3938,218,21.68,82.59,99.56,14.22
+Decline,9618,320,34.11,81.26,108.44,34.72

@@ -1,0 +1,9 @@
+metric,value
+Total Tracks in Lifecycle Dataset,575
+Tracks with Consistent Explicit Metadata,570
+Tracks with Conflicting Explicit Metadata,5
+Tracks in Final Analysis,570
+Missing Content Categories,0
+Performance Summary Groups,2
+Stage Distribution Groups,2
+Performance Track Counts Match,True
